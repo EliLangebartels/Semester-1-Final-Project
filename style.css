@@ -1,0 +1,76 @@
+body {
+    background-color: black;
+    text-align: center;
+    align-items: center;
+    background-size: cover;
+    color: lime;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+p {
+    font-size: large;
+}
+.startButton {
+    background-color: lime;
+    height: 100px;
+    width: 200px;
+    font-size: 70px;
+    border-radius: 15px;
+}
+.questions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 400px;
+    height: 150px;
+}
+.questions button {
+    flex: 1 0 50%; 
+    padding: 40px;
+    box-sizing: border-box;
+    background-color: gray;
+    border-radius: 10px;
+}
+.centerAnswers {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    text-align: center;  
+}
+.questionTextBox {
+    height: 100px;
+    width: 400px;
+    margin: 20px;
+    background-color: gray;
+    border-radius: 20px;
+}
+.questionPicBox {
+    height: 200px;
+    width: 400px;
+    margin: 20px;
+}
+#questionPic {
+    height: 100%;
+    width: 100%
+}
+.addBox {
+    height: 500px;
+    width: 300px;
+    background-color: gray;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#addNum {
+    font-size: 350px;
+}
+#level1Btn {
+    display: none;
+    background-color: lime;
+    height: 100px;
+    width: 200px;
+    font-size: 70px;
+    border-radius: 15px;
+}
